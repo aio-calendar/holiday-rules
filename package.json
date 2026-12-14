@@ -1,0 +1,24 @@
+{
+  "name": "holiday-rules",
+  "version": "0.1.0",
+  "description": "Public holidays for the US, UK, Canada, Australia, Ireland, New Zealand and South Africa, for any year, from rules kept as plain JSON. Observed and substitute days included. Zero dependencies.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./countries.json": "./data/countries.json"
+  },
+  "files": ["dist", "data"],
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "build": "node scripts/build-data.mjs && tsc",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "keywords": ["holidays", "public holidays", "bank holidays", "federal holidays", "calendar", "easter", "lunar new year", "observed holidays"],
+  "homepage": "https://aiocalendar.com",
+  "repository": { "type": "git", "url": "git+https://github.com/comficker/holiday-rules.git" },
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.6.0" }
+}
