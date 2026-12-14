@@ -17,7 +17,7 @@
   },
   "keywords": ["holidays", "public holidays", "bank holidays", "federal holidays", "calendar", "easter", "lunar new year", "observed holidays"],
   "homepage": "https://aiocalendar.com",
-  "repository": { "type": "git", "url": "git+https://github.com/comficker/holiday-rules.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/aio-calendar/holiday-rules.git" },
   "license": "MIT",
   "engines": { "node": ">=18" },
   "devDependencies": { "typescript": "^5.6.0" }
